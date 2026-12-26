@@ -1,0 +1,6 @@
+{
+  "name": "Smart Way Service",
+  "description": "مكتب خدمات وتسجيلات إدارية وتعليمية في البليدة مع دليل الخدمات، الآجال الرسمية، حالة العمل الفورية، والتواصل المباشر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

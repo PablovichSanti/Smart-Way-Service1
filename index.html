@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!--
+      تنبيه هام (الاستثناء الوحيد لقاعدة فصل الخاص عن العام):
+      وسوم SEO وOpenGraph التالية ثابتة في HTML حتى تقرأها محركات البحث ومنصات المشاركة.
+      يجب تعديلها يدوياً لكل مكتب جديد بالتوازي مع تعديل config.private.js.
+    -->
+    <title>Smart Way Service — خدمات وتسجيلات إدارية وتعليمية</title>
+    <meta name="description" content="مكتب خدمات وتسجيلات إدارية وتعليمية في البليدة (حي 13 ماي زعبانة): الآجال الرسمية، دليل الخدمات والوثائق، حالة العمل الفورية بتوقيت الجزائر، والتواصل المباشر." />
+    <meta property="og:title" content="Smart Way Service — خدمات وتسجيلات إدارية وتعليمية" />
+    <meta property="og:description" content="دليل الخدمات الإدارية والتعليمية والسيارات والآجال الرسمية مع أوقات العمل المباشرة بتوقيت الجزائر." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_DZ" />
+    <meta property="og:image" content="./assets/aistudio/Smart_Way_d1392fd1.PNG" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Smart Way Service — خدمات وتسجيلات إدارية وتعليمية" />
+    <meta name="twitter:description" content="خدمات وتسجيلات إدارية وتعليمية في البليدة مع دليل واضح للوثائق والآجال." />
+    <link rel="icon" type="image/png" href="./assets/aistudio/Smart_Way_d1392fd1.PNG" />
+    <link rel="apple-touch-icon" href="./assets/aistudio/Smart_Way_d1392fd1.PNG" />
+    <!-- نهاية قسم وسوم SEO/OG الخاصة بالمكتب -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">انتقل مباشرة إلى المحتوى</a>
+
+    <!-- شريط تنبيه يظهر فقط عند تفعيل معاينة محلية لملف JSON مستورد -->
+    <div id="preview-banner" class="preview-banner" hidden role="status" aria-live="polite">
+      <div class="container preview-banner-inner">
+        <span>معاينة محلية نشطة — لا تُنشر للزوار.</span>
+        <button type="button" id="preview-reset-btn" class="text-btn">العودة للأصل</button>
+      </div>
+    </div>
+
+    <!-- رأس صفحة خفيف ومناسب للهاتف -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" id="header-brand" aria-label="الرئيسية">
+          <span class="brand-logo-slot" id="header-logo"></span>
+          <span class="brand-text">
+            <span class="brand-name" id="header-brand-name">مكتب الخدمات</span>
+            <span class="brand-sub" id="header-brand-sub"></span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="التنقل السريع">
+          <a href="#deadlines" class="nav-link">الآجال</a>
+          <a href="#services" class="nav-link">الخدمات</a>
+          <a href="#resources" class="nav-link" id="nav-resources-link" hidden>الموارد</a>
+          <a href="#location" class="nav-link">التواصل</a>
+          <a href="#faq" class="nav-link">الأسئلة</a>
+        </nav>
+
+        <div class="header-cta-zone" id="header-cta-zone"></div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- البانر الرئيسي المركزي الحيوي -->
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-logo-wrap" id="hero-logo-wrap" hidden></div>
+            <div class="hero-brand-chip" id="hero-brand-chip" hidden></div>
+
+            <h1 id="hero-title" class="hero-title">
+              كل معاملاتك في مكان واحد
+            </h1>
+            <p class="hero-lead">
+              تسجيلات، وثائق ومتابعة بسهولة — بدون ما يفوتك أي أجل
+            </p>
+
+            <!-- شريط البحث الفوري -->
+            <div class="hero-search-wrap" role="search" aria-label="البحث في الخدمات والآجال">
+              <label for="search-input" class="sr-only">ابحث عن خدمة أو وثيقة</label>
+              <div class="search-box">
+                <span class="search-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </span>
+                <input
+                  id="search-input"
+                  type="search"
+                  class="search-input"
+                  placeholder="ابحث عن خدمة: منحة، عدل، ذهبية، مراسلة..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <button type="button" id="search-clear-btn" class="search-clear" hidden aria-label="مسح البحث">
+                  مسح
+                </button>
+              </div>
+              <div id="search-count" class="search-count tabular-nums" aria-live="polite" hidden></div>
+            </div>
+
+            <!-- حالة مفتوح الآن / مغلق الآن بتوقيت الجزائر -->
+            <div class="hero-status" id="hero-status" aria-live="polite"></div>
+
+            <!-- زران واضحان في الوسط -->
+            <div class="hero-actions" id="hero-actions"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم الآجال القادمة -->
+      <section class="section" id="deadlines" aria-labelledby="deadlines-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="deadlines-title" class="section-title">
+              الآجال <span class="title-accent">القادمة</span>
+            </h2>
+            <span class="title-bar" aria-hidden="true"></span>
+            <p class="section-subtitle">
+              أنجز تسجيلك قبل انتهاء الموعد (23:59 بتوقيت الجزائر) — راسلنا لنؤكد لك الوثائق.
+            </p>
+          </div>
+
+          <div class="deadlines-grid" id="deadlines-list"></div>
+        </div>
+      </section>
+
+      <!-- شريط تنبيه واحد واضح ومختصر -->
+      <section class="notice-band" aria-label="تنبيهات مهمة">
+        <div class="container">
+          <div class="notice-strip" id="notice-strip"></div>
+        </div>
+      </section>
+
+      <!-- قسم الخدمات القابلة للطي (Accordions) -->
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="services-head-row">
+            <div class="section-head section-head-compact">
+              <h2 id="services-title" class="section-title">
+                دليل <span class="title-accent">الخدمات</span>
+              </h2>
+              <span class="title-bar" aria-hidden="true"></span>
+            </div>
+
+            <!-- فلتر نمط الإنجاز البسيط -->
+            <div class="mode-filters-wrap">
+              <div class="segmented" id="mode-filters" role="group" aria-label="فلترة حسب النمط"></div>
+              <button type="button" id="reset-filters-btn" class="text-btn" hidden>إلغاء الفلتر</button>
+            </div>
+          </div>
+
+          <!-- خانات الفئات القابلة للطي -->
+          <div class="categories-stack" id="services-list" aria-live="polite"></div>
+
+          <!-- حالة عدم وجود نتائج مع اقتراح أقرب الخدمات -->
+          <div class="empty-state" id="services-empty" hidden>
+            <h3 class="empty-title">لم نجد خدمة مطابقة لعبارة البحث</h3>
+            <p class="empty-text">
+              جرّب كلمة أبسط، أو اختر من أقرب الخدمات أدناه، أو تواصل معنا مباشرة.
+            </p>
+            <div class="suggestions-list" id="suggestions-list"></div>
+            <div class="empty-actions" id="empty-actions"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم الموارد والروابط المفيدة (يُخفى تلقائياً إذا كانت القائمة فارغة) -->
+      <section class="section" id="resources" aria-labelledby="resources-title" hidden>
+        <div class="container">
+          <div class="section-head">
+            <h2 id="resources-title" class="section-title">
+              موارد <span class="title-accent">مفيدة</span>
+            </h2>
+            <span class="title-bar" aria-hidden="true"></span>
+            <p class="section-subtitle">
+              روابط، أدلة، ونماذج تساعدك قبل إتمام معاملتك.
+            </p>
+          </div>
+
+          <div class="resources-grid" id="resources-list"></div>
+        </div>
+      </section>
+
+      <!-- قسم التواصل والعنوان في بطاقة واحدة نظيفة -->
+      <section class="section" id="location" aria-labelledby="location-title">
+        <div class="container">
+          <div class="contact-card" id="contact-card"></div>
+
+          <!-- قسم الفريق (مخفي تلقائياً إذا كانت team فارغة) -->
+          <div class="team-block" id="team-block" hidden>
+            <h3 class="subsection-title">الفريق المسؤول</h3>
+            <div class="team-list" id="team-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم الأسئلة الشائعة القابلة للطي -->
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="faq-title" class="section-title">
+              أسئلة <span class="title-accent">شائعة</span>
+            </h2>
+            <span class="title-bar" aria-hidden="true"></span>
+            <p class="section-subtitle">
+              إجابات سريعة قبل تواصلك أو تنقلك.
+            </p>
+          </div>
+
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- تذييل مبسّط -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <strong id="footer-brand-name">مكتب الخدمات</strong>
+          <span class="footer-sep" aria-hidden="true">—</span>
+          <span id="footer-location">خدمات وتسجيلات</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- شريط واتساب سفلي ثابت ومريح للجوال (يُخفى إذا كان رقم واتساب فارغاً) -->
+    <div id="mobile-wa-bar" class="sticky-wa-bar" hidden></div>
+
+    <!-- شات بوت صغير للمساعدة الفورية (يعمل محلياً دون خادم ودون بيانات خاصة مدمجة) -->
+    <button
+      type="button"
+      id="chat-toggle-btn"
+      class="chat-fab"
+      aria-expanded="false"
+      aria-controls="chat-widget"
+      aria-label="افتح المساعد السريع للإجابة عن الأسئلة"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span class="chat-fab-label">اسألنا</span>
+    </button>
+
+    <aside id="chat-widget" class="chat-widget" hidden role="dialog" aria-label="المساعد السريع">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <strong class="chat-title" id="chat-title">المساعد السريع</strong>
+        </div>
+        <div class="chat-header-actions">
+          <button type="button" id="chat-clear-btn" class="chat-clear-btn" aria-label="مسح المحادثة">مسح</button>
+          <button type="button" id="chat-close-btn" class="chat-close" aria-label="إغلاق المحادثة">×</button>
+        </div>
+      </div>
+
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite"></div>
+
+      <div id="chat-quick-chips" class="chat-quick-chips" aria-label="أسئلة سريعة"></div>
+
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <label for="chat-input" class="sr-only">اكتب سؤالك</label>
+        <input
+          id="chat-input"
+          type="text"
+          class="chat-input"
+          placeholder="اكتب سؤالك هنا..."
+          maxlength="240"
+        />
+        <button type="submit" class="chat-send" aria-label="إرسال السؤال">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </aside>
+
+    <!-- لوحة إدارة المحتوى والموارد (تعديل ومعاينة محلية + تحميل ملفات JS جاهزة) -->
+    <div id="editor-backdrop" class="editor-backdrop" hidden>
+      <div id="editor-modal" class="editor-modal" role="dialog" aria-modal="true" aria-labelledby="editor-modal-title">
+        <div class="editor-header">
+          <div>
+            <h2 id="editor-modal-title" class="editor-title">إدارة المحتوى والموارد</h2>
+            <p class="editor-subtitle">أضف وعدّل الخدمات، الموارد، الآجال، الفئات، الأسئلة وبيانات المكتب دون برمجة.</p>
+          </div>
+          <button type="button" id="editor-close-btn" class="editor-close" aria-label="إغلاق لوحة الإدارة">×</button>
+        </div>
+
+        <div class="editor-notice">
+          التعديلات تُحفظ فوراً للمعاينة داخل متصفحك فقط ولا تُنشر للزوار تلقائياً. للنشر، حمّل <code>catalog.public.js</code> أو <code>config.private.js</code> واستبدل الملف الأصلي في الاستضافة.
+        </div>
+
+        <div class="editor-tabs" role="tablist" aria-label="أقسام الإدارة">
+          <button type="button" class="editor-tab is-active" role="tab" aria-selected="true" data-editor-tab="services">الخدمات</button>
+          <button type="button" class="editor-tab" role="tab" aria-selected="false" data-editor-tab="resources">الموارد</button>
+          <button type="button" class="editor-tab" role="tab" aria-selected="false" data-editor-tab="deadlines">الآجال</button>
+          <button type="button" class="editor-tab" role="tab" aria-selected="false" data-editor-tab="categories">الفئات</button>
+          <button type="button" class="editor-tab" role="tab" aria-selected="false" data-editor-tab="faq">الأسئلة</button>
+          <button type="button" class="editor-tab" role="tab" aria-selected="false" data-editor-tab="office">بيانات المكتب</button>
+        </div>
+
+        <div id="editor-body" class="editor-body" role="tabpanel"></div>
+
+        <div class="editor-footer">
+          <div class="editor-footer-exports">
+            <button type="button" id="editor-dl-catalog-btn" class="btn btn-primary btn-sm">تحميل catalog.public.js</button>
+            <button type="button" id="editor-dl-private-btn" class="btn btn-primary btn-sm">تحميل config.private.js</button>
+            <button type="button" id="editor-export-json-btn" class="btn btn-soft btn-sm">تصدير JSON</button>
+            <label class="btn btn-outline btn-sm file-label">
+              <span>استيراد JSON</span>
+              <input type="file" id="import-json-input" accept="application/json,.json" class="sr-only" />
+            </label>
+          </div>
+          <button type="button" id="editor-reset-btn" class="text-btn">إعادة للأصل</button>
+        </div>
+        <div id="data-feedback" class="data-feedback editor-feedback" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- إشعار مؤقت (Toast) -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- تحميل الملفات بوسوم script مباشرة دون fetch ودون خطوة بناء -->
+    <script src="./config.private.js"></script>
+    <script src="./catalog.public.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
